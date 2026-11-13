@@ -16,8 +16,7 @@ const app = express();
 
 const allowedOrigins = [
   'http://localhost:5173',
-  'https://portfolio.vercel.app',
-  'https://portfolio-git-main.vercel.app'
+  'https://portfolio-tan-nine-82.vercel.app/',
 ];
 
 app.use(cors({
