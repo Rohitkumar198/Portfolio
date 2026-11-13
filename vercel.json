@@ -2,11 +2,11 @@
 {
   "services": {
     "frontend": {
-      "root": "frontend/",
+      "root": "Frontend/",
       "framework": "vite"
     },
     "backend": {
-      "root": "backend/",
+      "root": "Backend/",
       "entrypoint": "server.js",
       "framework": "express"
     }
@@ -15,13 +15,13 @@
     {
       "source": "/api/(.*)",
       "destination": {
-        "service": "backend"
+        "service": "Backend"
       }
     },
     {
       "source": "/(.*)",
       "destination": {
-        "service": "frontend"
+        "service": "Frontend"
       }
     }
   ]
