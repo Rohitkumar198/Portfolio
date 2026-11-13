@@ -2,7 +2,7 @@
 {
   "services": {
     "frontend": {
-      "root": "Frontend/",
+      "root": "frontend/",
       "framework": "vite"
     },
     "backend": {
