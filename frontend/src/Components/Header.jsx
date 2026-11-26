@@ -5,7 +5,7 @@ const Header = () => {
       <nav className="navbar nav-item">
         <a href="#home" className="logo">Portfolio</a>
         <a href="#home">Home</a>
-        <a href="#about">Experience</a>
+       <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a href="#project">Projects</a>
         <a href="#contact">Contact Us</a>
