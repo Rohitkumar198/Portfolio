@@ -9,6 +9,7 @@ const skillCategories = [
       { name: "CSS3", logo: "css3", color: "1572B6" },
       { name: "JavaScript", logo: "javascript", color: "F7DF1E", logoColor: "black" },
       { name: "React.js", logo: "react", color: "61DAFB", logoColor: "black" },
+      { name: "React Native", logo: "react", color: "61DAFB", logoColor: "black" },
       { name: "Next.js", logo: "nextdotjs", color: "000000" },
       { name: "Redux Toolkit", logo: "redux", color: "764ABC" },
       { name: "Tailwind CSS", logo: "tailwindcss", color: "06B6D4" },
