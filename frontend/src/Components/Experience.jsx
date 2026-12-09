@@ -6,7 +6,7 @@ const Experience = () => {
         <h2 className="sub-title">Experience</h2>
 
         <div className="experience-item">
-          <h3>CBBC Wonders Pvt. Ltd. (JiPanditJi)</h3>
+          <h3>CBBC Wonders Pvt. Ltd. [ JiPanditJi ]</h3>
 
           <p className="experience-role">
             Full Stack Developer | May 2026 – Present
