@@ -30,13 +30,6 @@ const Home = () => {
        reliable, user-centric applications.
         </p>
 
-        <div className="home-sci">
-          <a href="#"><i className="fa-brands fa-facebook-f"></i></a>
-          <a href="#"><i className="fa-brands fa-instagram"></i></a>
-          <a href="#"><i className="fa-brands fa-whatsapp"></i></a>
-          <a href="#"><i className="fa-brands fa-linkedin-in"></i></a>
-        </div>
-
         <a href="#about" className="btn-box">More About Me</a>
       </div>
 

@@ -148,7 +148,7 @@ section {
 
 .btn-box {
     display: inline-block;
-    margin-top: 1.4rem;
+    margin: 4rem 0;
     padding: .7rem 1.5rem;
     background: #0ef;
     border: none;
@@ -336,7 +336,6 @@ section {
     align-items: center;
     flex-wrap: wrap;
     gap: 2rem;
-    margin: 1rem 0 10rem;
 }
 
 #projects a,
